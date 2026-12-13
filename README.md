@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-<a href="https://gistgithub.live/GTA_6_PC">
+<a href="https://gistgithub.live/GTA_6">
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Download GTA 6 for Windows"/>
 </a>
 
